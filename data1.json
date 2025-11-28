@@ -1,0 +1,31 @@
+{
+  "employee": {
+    "id": 101,
+    "name": "Bala",
+    "role": "Business Analyst",
+    "skills": [
+      "Workflow Optimization",
+      "Data Modeling",
+      "Excel",
+      "Presentation Design"
+    ],
+    "contact": {
+      "email": "bala@example.com",
+      "phone": "+91-9876543210"
+    },
+    "projects": [
+      {
+        "project_id": "P001",
+        "title": "Competency Framework Simulation",
+        "status": "Completed",
+        "year": 2025
+      },
+      {
+        "project_id": "P002",
+        "title": "Data Visualization Dashboard",
+        "status": "In Progress",
+        "year": 2025
+      }
+    ]
+  }
+}
